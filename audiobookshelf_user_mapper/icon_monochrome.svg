@@ -1,0 +1,14 @@
+<svg viewBox="0 0 1237.26 1237.26" xmlns="http://www.w3.org/2000/svg">
+  <g fill="currentColor">
+    <rect x="240" y="210" width="96" height="420" rx="30"/>
+    <rect x="378" y="210" width="96" height="420" rx="30"/>
+    <rect x="516" y="210" width="96" height="420" rx="30"/>
+    <rect x="200" y="656" width="452" height="56" rx="28"/>
+    <circle cx="845" cy="405" r="84"/>
+    <path d="M705 668c0-78 62-130 140-130s140 52 140 130v34H705v-34z"/>
+    <circle cx="650" cy="840" r="66"/>
+    <path d="M542 1030c0-60 48-100 108-100s108 40 108 100v26H542v-26z"/>
+    <circle cx="885" cy="840" r="66"/>
+    <path d="M777 1030c0-60 48-100 108-100s108 40 108 100v26H777v-26z"/>
+  </g>
+</svg>
