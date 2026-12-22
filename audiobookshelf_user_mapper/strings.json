@@ -1,0 +1,6 @@
+{
+  "manifest": {
+    "name": "Audiobookshelf User Mapper",
+    "description": "Maps Music Assistant users to Audiobookshelf users, automatically minting per-user API keys and provisioning isolated Audiobookshelf music sources."
+  }
+}
